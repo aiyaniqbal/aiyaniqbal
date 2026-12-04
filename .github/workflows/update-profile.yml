@@ -1,0 +1,46 @@
+name: Update GitHub Profile Terminal
+
+on:
+  schedule:
+    # Runs daily at 03:17 UTC
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-profile:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install chart dependencies
+        run: python -m pip install --no-cache-dir -r requirements.txt
+
+      - name: Fetch verified GitHub profile data
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: ${{ github.repository_owner }}
+        run: python scripts/fetch_github_data.py
+
+      - name: Regenerate terminal assets and README
+        run: python scripts/generate_readme_assets.py
+
+      - name: Commit updated dashboard assets if changed
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add README.md data/profile-stats.json assets/
+            git commit -m "chore: refresh developer terminal metrics and charts"
+            git push
+          else
+            echo "No dashboard changes detected."
+          fi
