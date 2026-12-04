@@ -1,0 +1,1748 @@
+{
+  "generated_at": "2026-12-04T14:46:48Z",
+  "as_of_date": "2026-12-04",
+  "profile": {
+    "username": "aiyaniqbal",
+    "name": "Aiyan Iqbal",
+    "role": "Computer Science Engineering Student",
+    "headline": "Computer Science Engineering Student | Building Software, AI & ML Projects",
+    "url": "https://github.com/aiyaniqbal",
+    "avatar_url": "https://avatars.githubusercontent.com/u/218120045?v=4",
+    "avatar_data_uri": "data:image/jpeg;base64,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",
+    "followers": 0,
+    "following": 0,
+    "public_repos": 6,
+    "project_repos_count": 5,
+    "total_stars": 3,
+    "created_at": "2025-06-26",
+    "sector_badge": "FULL-STACK \u00b7 AI/ML \u00b7 TS/JS/PY",
+    "linkedin_url": "https://www.linkedin.com/in/aiyan-iqbal-486892343/"
+  },
+  "metrics": {
+    "contributions_last_year": 35,
+    "contributions_this_year": 35,
+    "contributions_26w": 35,
+    "active_days_26w": 11,
+    "contributions_last_30d": 11,
+    "contributions_prev_30d": 12,
+    "delta_30d": -1,
+    "delta_30d_pct": -8.3,
+    "momentum_index": 11.05,
+    "active_period_start": "2026-07-08",
+    "active_period_end": "2026-11-28",
+    "active_span_days": 144,
+    "total_language_bytes": 2150562,
+    "current_streak_days": 0,
+    "best_streak_days": 2,
+    "best_streak_start": "2026-10-14",
+    "best_streak_end": "2026-10-15",
+    "last_active_date": "2026-11-28"
+  },
+  "holdings": [
+    {
+      "symbol": "STUDE",
+      "name": "student-score-predictor",
+      "full_name": "aiyaniqbal/student-score-predictor",
+      "url": "https://github.com/aiyaniqbal/student-score-predictor",
+      "description": "An ML-powered student analytics platform that predicts examination scores using Multiple Linear Regression and identifies potential academic failure risks using Logistic Regression. Features interactive predictions, what-if analysis, model insights, and personalized academic support recommendations.",
+      "primary_language": "JavaScript",
+      "technology": "JavaScript / Python",
+      "stars": 1,
+      "forks": 0,
+      "pushed_at": "2026-11-28T15:39:27Z",
+      "pushed_date": "2026-11-28",
+      "days_since_push": 6,
+      "activity_state": "active",
+      "activity_label": "Active (6d)",
+      "topics": []
+    },
+    {
+      "symbol": "CHHAN",
+      "name": "chhand",
+      "full_name": "aiyaniqbal/chhand",
+      "url": "https://github.com/aiyaniqbal/chhand",
+      "description": "An AI-powered Hindi poetry co-writer that analyzes Devanagari meter (matras), detects rhythmic errors, suggests verified rewrites, and helps writers discover rhyming words while keeping creative control in human hands.",
+      "primary_language": "Python",
+      "technology": "Python / JavaScript",
+      "stars": 1,
+      "forks": 0,
+      "pushed_at": "2026-11-21T09:03:02Z",
+      "pushed_date": "2026-11-21",
+      "days_since_push": 13,
+      "activity_state": "active",
+      "activity_label": "Active (13d)",
+      "topics": []
+    },
+    {
+      "symbol": "LERNA",
+      "name": "Lernaut",
+      "full_name": "aiyaniqbal/Lernaut",
+      "url": "https://github.com/aiyaniqbal/Lernaut",
+      "description": "",
+      "primary_language": "TypeScript",
+      "technology": "TypeScript / Python",
+      "stars": 1,
+      "forks": 0,
+      "pushed_at": "2026-10-25T05:21:30Z",
+      "pushed_date": "2026-10-25",
+      "days_since_push": 40,
+      "activity_state": "recent",
+      "activity_label": "Recent (40d)",
+      "topics": []
+    },
+    {
+      "symbol": "AITEA",
+      "name": "AI-Teacher",
+      "full_name": "aiyaniqbal/AI-Teacher",
+      "url": "https://github.com/aiyaniqbal/AI-Teacher",
+      "description": "AI-powered virtual teacher that turns any topic or uploaded material into a personalized, RAG-grounded lesson \u2014 with a  Avatar, natural voice, multilingual support, and adaptive quizzes that respond to how the student answers.",
+      "primary_language": "TypeScript",
+      "technology": "TypeScript / JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-09-05T10:16:50Z",
+      "pushed_date": "2026-09-05",
+      "days_since_push": 90,
+      "activity_state": "quiet",
+      "activity_label": "Quiet (90d)",
+      "topics": []
+    },
+    {
+      "symbol": "SPAMG",
+      "name": "Spam-Guard",
+      "full_name": "aiyaniqbal/Spam-Guard",
+      "url": "https://github.com/aiyaniqbal/Spam-Guard",
+      "description": "ML-powered SMS spam detector using Logistic Regression + TF-IDF (98% accuracy), served via FastAPI with a real-time web interface.",
+      "primary_language": "HTML",
+      "technology": "HTML / Python",
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-07-08T05:35:33Z",
+      "pushed_date": "2026-07-08",
+      "days_since_push": 149,
+      "activity_state": "quiet",
+      "activity_label": "Quiet (149d)",
+      "topics": [
+        "fastapi",
+        "machine-learning",
+        "nlp",
+        "pandas",
+        "python"
+      ]
+    }
+  ],
+  "languages": [
+    {
+      "name": "TypeScript",
+      "bytes": 898133,
+      "percentage": 41.76,
+      "color": "#3988D4"
+    },
+    {
+      "name": "JavaScript",
+      "bytes": 569372,
+      "percentage": 26.48,
+      "color": "#F0DB4F"
+    },
+    {
+      "name": "Python",
+      "bytes": 496005,
+      "percentage": 23.06,
+      "color": "#32D05B"
+    },
+    {
+      "name": "CSS",
+      "bytes": 141805,
+      "percentage": 6.59,
+      "color": "#AB87C4"
+    },
+    {
+      "name": "HTML",
+      "bytes": 35294,
+      "percentage": 1.64,
+      "color": "#FA514E"
+    },
+    {
+      "name": "Shell & Scripts",
+      "bytes": 9953,
+      "percentage": 0.46,
+      "color": "#929BA7"
+    }
+  ],
+  "calendar_26w": [
+    {
+      "week_start": "2026-06-07",
+      "total": 0,
+      "days": [
+        {
+          "date": "2026-06-07",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-06-08",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-06-09",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-06-10",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-06-11",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-06-12",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-06-13",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        }
+      ]
+    },
+    {
+      "week_start": "2026-06-14",
+      "total": 0,
+      "days": [
+        {
+          "date": "2026-06-14",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-06-15",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-06-16",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-06-17",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-06-18",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-06-19",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-06-20",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        }
+      ]
+    },
+    {
+      "week_start": "2026-06-21",
+      "total": 0,
+      "days": [
+        {
+          "date": "2026-06-21",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-06-22",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-06-23",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-06-24",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-06-25",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-06-26",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-06-27",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        }
+      ]
+    },
+    {
+      "week_start": "2026-06-28",
+      "total": 0,
+      "days": [
+        {
+          "date": "2026-06-28",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-06-29",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-06-30",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-07-01",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-07-02",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-07-03",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-07-04",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        }
+      ]
+    },
+    {
+      "week_start": "2026-07-05",
+      "total": 6,
+      "days": [
+        {
+          "date": "2026-07-05",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-07-06",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-07-07",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-07-08",
+          "count": 6,
+          "level": 4,
+          "in_range": true
+        },
+        {
+          "date": "2026-07-09",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-07-10",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-07-11",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        }
+      ]
+    },
+    {
+      "week_start": "2026-07-12",
+      "total": 0,
+      "days": [
+        {
+          "date": "2026-07-12",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-07-13",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-07-14",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-07-15",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-07-16",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-07-17",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-07-18",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        }
+      ]
+    },
+    {
+      "week_start": "2026-07-19",
+      "total": 0,
+      "days": [
+        {
+          "date": "2026-07-19",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-07-20",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-07-21",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-07-22",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-07-23",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-07-24",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-07-25",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        }
+      ]
+    },
+    {
+      "week_start": "2026-07-26",
+      "total": 0,
+      "days": [
+        {
+          "date": "2026-07-26",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-07-27",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-07-28",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-07-29",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-07-30",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-07-31",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-08-01",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        }
+      ]
+    },
+    {
+      "week_start": "2026-08-02",
+      "total": 0,
+      "days": [
+        {
+          "date": "2026-08-02",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-08-03",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-08-04",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-08-05",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-08-06",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-08-07",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-08-08",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        }
+      ]
+    },
+    {
+      "week_start": "2026-08-09",
+      "total": 0,
+      "days": [
+        {
+          "date": "2026-08-09",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-08-10",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-08-11",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-08-12",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-08-13",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-08-14",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-08-15",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        }
+      ]
+    },
+    {
+      "week_start": "2026-08-16",
+      "total": 0,
+      "days": [
+        {
+          "date": "2026-08-16",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-08-17",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-08-18",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-08-19",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-08-20",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-08-21",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-08-22",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        }
+      ]
+    },
+    {
+      "week_start": "2026-08-23",
+      "total": 0,
+      "days": [
+        {
+          "date": "2026-08-23",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-08-24",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-08-25",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-08-26",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-08-27",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-08-28",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-08-29",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        }
+      ]
+    },
+    {
+      "week_start": "2026-08-30",
+      "total": 5,
+      "days": [
+        {
+          "date": "2026-08-30",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-08-31",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-09-01",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-09-02",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-09-03",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-09-04",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-09-05",
+          "count": 5,
+          "level": 4,
+          "in_range": true
+        }
+      ]
+    },
+    {
+      "week_start": "2026-09-06",
+      "total": 0,
+      "days": [
+        {
+          "date": "2026-09-06",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-09-07",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-09-08",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-09-09",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-09-10",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-09-11",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-09-12",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        }
+      ]
+    },
+    {
+      "week_start": "2026-09-13",
+      "total": 1,
+      "days": [
+        {
+          "date": "2026-09-13",
+          "count": 1,
+          "level": 1,
+          "in_range": true
+        },
+        {
+          "date": "2026-09-14",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-09-15",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-09-16",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-09-17",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-09-18",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-09-19",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        }
+      ]
+    },
+    {
+      "week_start": "2026-09-20",
+      "total": 0,
+      "days": [
+        {
+          "date": "2026-09-20",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-09-21",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-09-22",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-09-23",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-09-24",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-09-25",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-09-26",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        }
+      ]
+    },
+    {
+      "week_start": "2026-09-27",
+      "total": 0,
+      "days": [
+        {
+          "date": "2026-09-27",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-09-28",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-09-29",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-09-30",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-10-01",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-10-02",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-10-03",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        }
+      ]
+    },
+    {
+      "week_start": "2026-10-04",
+      "total": 0,
+      "days": [
+        {
+          "date": "2026-10-04",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-10-05",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-10-06",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-10-07",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-10-08",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-10-09",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-10-10",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        }
+      ]
+    },
+    {
+      "week_start": "2026-10-11",
+      "total": 8,
+      "days": [
+        {
+          "date": "2026-10-11",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-10-12",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-10-13",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-10-14",
+          "count": 6,
+          "level": 4,
+          "in_range": true
+        },
+        {
+          "date": "2026-10-15",
+          "count": 2,
+          "level": 2,
+          "in_range": true
+        },
+        {
+          "date": "2026-10-16",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-10-17",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        }
+      ]
+    },
+    {
+      "week_start": "2026-10-18",
+      "total": 3,
+      "days": [
+        {
+          "date": "2026-10-18",
+          "count": 3,
+          "level": 3,
+          "in_range": true
+        },
+        {
+          "date": "2026-10-19",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-10-20",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-10-21",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-10-22",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-10-23",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-10-24",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        }
+      ]
+    },
+    {
+      "week_start": "2026-10-25",
+      "total": 1,
+      "days": [
+        {
+          "date": "2026-10-25",
+          "count": 1,
+          "level": 1,
+          "in_range": true
+        },
+        {
+          "date": "2026-10-26",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-10-27",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-10-28",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-10-29",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-10-30",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-10-31",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        }
+      ]
+    },
+    {
+      "week_start": "2026-11-01",
+      "total": 0,
+      "days": [
+        {
+          "date": "2026-11-01",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-11-02",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-11-03",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-11-04",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-11-05",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-11-06",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-11-07",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        }
+      ]
+    },
+    {
+      "week_start": "2026-11-08",
+      "total": 0,
+      "days": [
+        {
+          "date": "2026-11-08",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-11-09",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-11-10",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-11-11",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-11-12",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-11-13",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-11-14",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        }
+      ]
+    },
+    {
+      "week_start": "2026-11-15",
+      "total": 6,
+      "days": [
+        {
+          "date": "2026-11-15",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-11-16",
+          "count": 5,
+          "level": 4,
+          "in_range": true
+        },
+        {
+          "date": "2026-11-17",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-11-18",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-11-19",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-11-20",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-11-21",
+          "count": 1,
+          "level": 1,
+          "in_range": true
+        }
+      ]
+    },
+    {
+      "week_start": "2026-11-22",
+      "total": 5,
+      "days": [
+        {
+          "date": "2026-11-22",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-11-23",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-11-24",
+          "count": 3,
+          "level": 3,
+          "in_range": true
+        },
+        {
+          "date": "2026-11-25",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-11-26",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-11-27",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-11-28",
+          "count": 2,
+          "level": 2,
+          "in_range": true
+        }
+      ]
+    },
+    {
+      "week_start": "2026-11-29",
+      "total": 0,
+      "days": [
+        {
+          "date": "2026-11-29",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-11-30",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-12-01",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-12-02",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-12-03",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-12-04",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-12-05",
+          "count": 0,
+          "level": 0,
+          "in_range": false
+        }
+      ]
+    }
+  ],
+  "candles_26w": [
+    {
+      "week_start": "2026-06-07",
+      "week_end": "2026-06-13",
+      "open": 0.0,
+      "high": 0.0,
+      "low": 0.0,
+      "close": 0.0,
+      "volume": 0,
+      "direction": "flat"
+    },
+    {
+      "week_start": "2026-06-14",
+      "week_end": "2026-06-20",
+      "open": 0.0,
+      "high": 0.0,
+      "low": 0.0,
+      "close": 0.0,
+      "volume": 0,
+      "direction": "flat"
+    },
+    {
+      "week_start": "2026-06-21",
+      "week_end": "2026-06-27",
+      "open": 0.0,
+      "high": 0.0,
+      "low": 0.0,
+      "close": 0.0,
+      "volume": 0,
+      "direction": "flat"
+    },
+    {
+      "week_start": "2026-06-28",
+      "week_end": "2026-07-04",
+      "open": 0.0,
+      "high": 0.0,
+      "low": 0.0,
+      "close": 0.0,
+      "volume": 0,
+      "direction": "flat"
+    },
+    {
+      "week_start": "2026-07-05",
+      "week_end": "2026-07-11",
+      "open": 0.0,
+      "high": 8.1,
+      "low": 0.0,
+      "close": 6.0,
+      "volume": 6,
+      "direction": "up"
+    },
+    {
+      "week_start": "2026-07-12",
+      "week_end": "2026-07-18",
+      "open": 6.0,
+      "high": 6.0,
+      "low": 4.51,
+      "close": 4.8,
+      "volume": 0,
+      "direction": "down"
+    },
+    {
+      "week_start": "2026-07-19",
+      "week_end": "2026-07-25",
+      "open": 4.8,
+      "high": 4.8,
+      "low": 3.55,
+      "close": 3.84,
+      "volume": 0,
+      "direction": "down"
+    },
+    {
+      "week_start": "2026-07-26",
+      "week_end": "2026-08-01",
+      "open": 3.84,
+      "high": 3.84,
+      "low": 2.78,
+      "close": 3.07,
+      "volume": 0,
+      "direction": "down"
+    },
+    {
+      "week_start": "2026-08-02",
+      "week_end": "2026-08-08",
+      "open": 3.07,
+      "high": 3.07,
+      "low": 2.16,
+      "close": 2.46,
+      "volume": 0,
+      "direction": "down"
+    },
+    {
+      "week_start": "2026-08-09",
+      "week_end": "2026-08-15",
+      "open": 2.46,
+      "high": 2.46,
+      "low": 1.67,
+      "close": 1.97,
+      "volume": 0,
+      "direction": "down"
+    },
+    {
+      "week_start": "2026-08-16",
+      "week_end": "2026-08-22",
+      "open": 1.97,
+      "high": 1.97,
+      "low": 1.28,
+      "close": 1.57,
+      "volume": 0,
+      "direction": "down"
+    },
+    {
+      "week_start": "2026-08-23",
+      "week_end": "2026-08-29",
+      "open": 1.57,
+      "high": 1.57,
+      "low": 0.96,
+      "close": 1.26,
+      "volume": 0,
+      "direction": "down"
+    },
+    {
+      "week_start": "2026-08-30",
+      "week_end": "2026-09-05",
+      "open": 1.26,
+      "high": 7.76,
+      "low": 1.08,
+      "close": 6.01,
+      "volume": 5,
+      "direction": "up"
+    },
+    {
+      "week_start": "2026-09-06",
+      "week_end": "2026-09-12",
+      "open": 6.01,
+      "high": 6.01,
+      "low": 4.51,
+      "close": 4.81,
+      "volume": 0,
+      "direction": "down"
+    },
+    {
+      "week_start": "2026-09-13",
+      "week_end": "2026-09-19",
+      "open": 4.81,
+      "high": 5.19,
+      "low": 4.63,
+      "close": 4.84,
+      "volume": 1,
+      "direction": "up"
+    },
+    {
+      "week_start": "2026-09-20",
+      "week_end": "2026-09-26",
+      "open": 4.84,
+      "high": 4.84,
+      "low": 3.58,
+      "close": 3.88,
+      "volume": 0,
+      "direction": "down"
+    },
+    {
+      "week_start": "2026-09-27",
+      "week_end": "2026-10-03",
+      "open": 3.88,
+      "high": 3.88,
+      "low": 2.81,
+      "close": 3.1,
+      "volume": 0,
+      "direction": "down"
+    },
+    {
+      "week_start": "2026-10-04",
+      "week_end": "2026-10-10",
+      "open": 3.1,
+      "high": 3.1,
+      "low": 2.19,
+      "close": 2.48,
+      "volume": 0,
+      "direction": "down"
+    },
+    {
+      "week_start": "2026-10-11",
+      "week_end": "2026-10-17",
+      "open": 2.48,
+      "high": 12.08,
+      "low": 2.33,
+      "close": 9.98,
+      "volume": 8,
+      "direction": "up"
+    },
+    {
+      "week_start": "2026-10-18",
+      "week_end": "2026-10-24",
+      "open": 9.98,
+      "high": 12.04,
+      "low": 9.8,
+      "close": 10.99,
+      "volume": 3,
+      "direction": "up"
+    },
+    {
+      "week_start": "2026-10-25",
+      "week_end": "2026-10-31",
+      "open": 10.99,
+      "high": 11.34,
+      "low": 9.54,
+      "close": 9.79,
+      "volume": 1,
+      "direction": "down"
+    },
+    {
+      "week_start": "2026-11-01",
+      "week_end": "2026-11-07",
+      "open": 9.79,
+      "high": 9.79,
+      "low": 7.54,
+      "close": 7.83,
+      "volume": 0,
+      "direction": "down"
+    },
+    {
+      "week_start": "2026-11-08",
+      "week_end": "2026-11-14",
+      "open": 7.83,
+      "high": 7.83,
+      "low": 5.97,
+      "close": 6.27,
+      "volume": 0,
+      "direction": "down"
+    },
+    {
+      "week_start": "2026-11-15",
+      "week_end": "2026-11-21",
+      "open": 6.27,
+      "high": 12.76,
+      "low": 6.12,
+      "close": 11.01,
+      "volume": 6,
+      "direction": "up"
+    },
+    {
+      "week_start": "2026-11-22",
+      "week_end": "2026-11-28",
+      "open": 11.01,
+      "high": 14.86,
+      "low": 10.86,
+      "close": 13.81,
+      "volume": 5,
+      "direction": "up"
+    },
+    {
+      "week_start": "2026-11-29",
+      "week_end": "2026-12-05",
+      "open": 13.81,
+      "high": 13.81,
+      "low": 10.75,
+      "close": 11.05,
+      "volume": 0,
+      "direction": "down"
+    }
+  ],
+  "recent_activity": [
+    {
+      "type": "PUSH",
+      "repo": "student-score-predictor",
+      "full_name": "aiyaniqbal/student-score-predictor",
+      "url": "https://github.com/aiyaniqbal/student-score-predictor",
+      "created_at": "2026-11-28",
+      "timestamp": "2026-11-28T10:15:40Z",
+      "sha": "de8bf94"
+    },
+    {
+      "type": "PUSH",
+      "repo": "student-score-predictor",
+      "full_name": "aiyaniqbal/student-score-predictor",
+      "url": "https://github.com/aiyaniqbal/student-score-predictor",
+      "created_at": "2026-11-28",
+      "timestamp": "2026-11-28T15:39:28Z",
+      "sha": "5af1e83"
+    },
+    {
+      "type": "PUSH",
+      "repo": "aiyaniqbal",
+      "full_name": "aiyaniqbal/aiyaniqbal",
+      "url": "https://github.com/aiyaniqbal/aiyaniqbal",
+      "created_at": "2026-11-24",
+      "timestamp": "2026-11-24T10:23:03Z",
+      "sha": "b288d11"
+    },
+    {
+      "type": "PUSH",
+      "repo": "chhand",
+      "full_name": "aiyaniqbal/chhand",
+      "url": "https://github.com/aiyaniqbal/chhand",
+      "created_at": "2026-11-21",
+      "timestamp": "2026-11-21T09:03:03Z",
+      "sha": "a1a3356"
+    },
+    {
+      "type": "PUSH",
+      "repo": "chhand",
+      "full_name": "aiyaniqbal/chhand",
+      "url": "https://github.com/aiyaniqbal/chhand",
+      "created_at": "2026-11-16",
+      "timestamp": "2026-11-16T16:30:03Z",
+      "sha": "29cddec"
+    }
+  ],
+  "recent_event_repo_counts": [
+    {
+      "repo": "chhand",
+      "full_name": "aiyaniqbal/chhand",
+      "events": 3
+    },
+    {
+      "repo": "student-score-predictor",
+      "full_name": "aiyaniqbal/student-score-predictor",
+      "events": 2
+    },
+    {
+      "repo": "aiyaniqbal",
+      "full_name": "aiyaniqbal/aiyaniqbal",
+      "events": 1
+    }
+  ]
+}
