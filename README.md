@@ -23,7 +23,7 @@
 
 - **Candles (`O_w`, `C_w`)**: Weekly Sunday–Saturday contribution sums (`V_w`) from GitHub's 26-week contribution calendar drive an exponential activity index: `C_w = 0.80 * O_w + V_w`, where `O_w = C_(w-1)` (seeded over prior trailing calendar weeks).
 - **Bullish vs Bearish**: Green (`#32D05B`) when weekly contributions push `C_w > O_w`; Red (`#FA514E`) when natural decay outweighs new weekly commits (`C_w < O_w`).
-- **Volume Pane**: Exact raw integer contributions `V_w` per week (`35` total across `26` weeks; latest closing index `11.05`).
+- **Volume Pane**: Exact raw integer contributions `V_w` per week (`39` total across `26` weeks; latest closing index `15.05`).
 
 </details>
 
@@ -57,7 +57,7 @@
   <img src="./assets/contribution-heatmap.svg" alt="26-Week GitHub Contribution Heatmap and Streaks" width="100%" />
 </div>
 
-> Current streak: `0 days` · Best streak: `2 days` (`2026-10-14` to `2026-10-15`) · Contributions this year (`2026`): `35`.
+> Current streak: `1 days` · Best streak: `2 days` (`2026-10-14` to `2026-10-15`) · Contributions this year (`2026`): `39`.
 
 ---
 
