@@ -19,7 +19,7 @@
 </div>
 
 <details>
-<summary>Chart Calculation &amp; Activity Index Formula (Verified Data · As of 2026-12-04)</summary>
+<summary>Chart Calculation &amp; Activity Index Formula (Verified Data · As of 2026-12-05)</summary>
 
 - **Candles (`O_w`, `C_w`)**: Weekly Sunday–Saturday contribution sums (`V_w`) from GitHub's 26-week contribution calendar drive an exponential activity index: `C_w = 0.80 * O_w + V_w`, where `O_w = C_(w-1)` (seeded over prior trailing calendar weeks).
 - **Bullish vs Bearish**: Green (`#32D05B`) when weekly contributions push `C_w > O_w`; Red (`#FA514E`) when natural decay outweighs new weekly commits (`C_w < O_w`).
@@ -39,7 +39,7 @@
 | `AITEA` | [**AI-Teacher**](https://github.com/aiyaniqbal/AI-Teacher) | `TypeScript / JavaScript` | **★ 0** | <img src="./assets/dot-quiet.svg" alt="Quiet" height="20" valign="middle" /> &nbsp; `2026-09-05` |
 | `SPAMG` | [**Spam-Guard**](https://github.com/aiyaniqbal/Spam-Guard) | `HTML / Python` | **★ 0** | <img src="./assets/dot-quiet.svg" alt="Quiet" height="20" valign="middle" /> &nbsp; `2026-07-08` |
 
-> Status reflects **actual latest code push (`pushed_at`)** as of `2026-12-04`: Active (`<= 21d`), Recent (`22–60d`), Quiet (`> 60d`).
+> Status reflects **actual latest code push (`pushed_at`)** as of `2026-12-05`: Active (`<= 21d`), Recent (`22–60d`), Quiet (`> 60d`).
 
 ---
 

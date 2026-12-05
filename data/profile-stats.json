@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T15:16:31Z",
-  "as_of_date": "2026-12-04",
+  "generated_at": "2026-12-05T05:19:44Z",
+  "as_of_date": "2026-12-05",
   "profile": {
     "username": "aiyaniqbal",
     "name": "Aiyan Iqbal",
@@ -51,9 +51,9 @@
       "forks": 0,
       "pushed_at": "2026-11-28T15:39:27Z",
       "pushed_date": "2026-11-28",
-      "days_since_push": 6,
+      "days_since_push": 7,
       "activity_state": "active",
-      "activity_label": "Active (6d)",
+      "activity_label": "Active (7d)",
       "topics": []
     },
     {
@@ -68,9 +68,9 @@
       "forks": 0,
       "pushed_at": "2026-11-21T09:03:02Z",
       "pushed_date": "2026-11-21",
-      "days_since_push": 13,
+      "days_since_push": 14,
       "activity_state": "active",
-      "activity_label": "Active (13d)",
+      "activity_label": "Active (14d)",
       "topics": []
     },
     {
@@ -85,9 +85,9 @@
       "forks": 0,
       "pushed_at": "2026-10-25T05:21:30Z",
       "pushed_date": "2026-10-25",
-      "days_since_push": 40,
+      "days_since_push": 41,
       "activity_state": "recent",
-      "activity_label": "Recent (40d)",
+      "activity_label": "Recent (41d)",
       "topics": []
     },
     {
@@ -102,9 +102,9 @@
       "forks": 0,
       "pushed_at": "2026-09-05T10:16:50Z",
       "pushed_date": "2026-09-05",
-      "days_since_push": 90,
+      "days_since_push": 91,
       "activity_state": "quiet",
-      "activity_label": "Quiet (90d)",
+      "activity_label": "Quiet (91d)",
       "topics": []
     },
     {
@@ -119,9 +119,9 @@
       "forks": 0,
       "pushed_at": "2026-07-08T05:35:33Z",
       "pushed_date": "2026-07-08",
-      "days_since_push": 149,
+      "days_since_push": 150,
       "activity_state": "quiet",
-      "activity_label": "Quiet (149d)",
+      "activity_label": "Quiet (150d)",
       "topics": [
         "fastapi",
         "machine-learning",
@@ -1414,7 +1414,7 @@
           "date": "2026-12-05",
           "count": 0,
           "level": 0,
-          "in_range": false
+          "in_range": true
         }
       ]
     }
@@ -1684,6 +1684,15 @@
   "recent_activity": [
     {
       "type": "PUSH",
+      "repo": "aiyaniqbal",
+      "full_name": "aiyaniqbal/aiyaniqbal",
+      "url": "https://github.com/aiyaniqbal/aiyaniqbal",
+      "created_at": "2026-12-04",
+      "timestamp": "2026-12-04T14:59:15Z",
+      "sha": "e708cdc"
+    },
+    {
+      "type": "PUSH",
       "repo": "student-score-predictor",
       "full_name": "aiyaniqbal/student-score-predictor",
       "url": "https://github.com/aiyaniqbal/student-score-predictor",
@@ -1717,15 +1726,6 @@
       "created_at": "2026-11-21",
       "timestamp": "2026-11-21T09:03:03Z",
       "sha": "a1a3356"
-    },
-    {
-      "type": "PUSH",
-      "repo": "chhand",
-      "full_name": "aiyaniqbal/chhand",
-      "url": "https://github.com/aiyaniqbal/chhand",
-      "created_at": "2026-11-16",
-      "timestamp": "2026-11-16T16:30:03Z",
-      "sha": "29cddec"
     }
   ],
   "recent_event_repo_counts": [
@@ -1735,14 +1735,14 @@
       "events": 3
     },
     {
-      "repo": "student-score-predictor",
-      "full_name": "aiyaniqbal/student-score-predictor",
+      "repo": "aiyaniqbal",
+      "full_name": "aiyaniqbal/aiyaniqbal",
       "events": 2
     },
     {
-      "repo": "aiyaniqbal",
-      "full_name": "aiyaniqbal/aiyaniqbal",
-      "events": 1
+      "repo": "student-score-predictor",
+      "full_name": "aiyaniqbal/student-score-predictor",
+      "events": 2
     }
   ]
 }
