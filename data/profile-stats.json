@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T05:19:44Z",
+  "generated_at": "2026-12-05T12:06:28Z",
   "as_of_date": "2026-12-05",
   "profile": {
     "username": "aiyaniqbal",
@@ -19,26 +19,43 @@
     "linkedin_url": "https://www.linkedin.com/in/aiyan-iqbal-486892343/"
   },
   "metrics": {
-    "contributions_last_year": 39,
-    "contributions_this_year": 39,
-    "contributions_26w": 39,
-    "active_days_26w": 12,
-    "contributions_last_30d": 15,
+    "contributions_last_year": 40,
+    "contributions_this_year": 40,
+    "contributions_26w": 40,
+    "active_days_26w": 13,
+    "contributions_last_30d": 16,
     "contributions_prev_30d": 12,
-    "delta_30d": 3,
-    "delta_30d_pct": 25.0,
-    "momentum_index": 15.05,
+    "delta_30d": 4,
+    "delta_30d_pct": 33.3,
+    "momentum_index": 16.05,
     "active_period_start": "2026-07-08",
-    "active_period_end": "2026-12-04",
-    "active_span_days": 150,
-    "total_language_bytes": 2230416,
-    "current_streak_days": 1,
+    "active_period_end": "2026-12-05",
+    "active_span_days": 151,
+    "total_language_bytes": 2249971,
+    "current_streak_days": 2,
     "best_streak_days": 2,
     "best_streak_start": "2026-10-14",
     "best_streak_end": "2026-10-15",
-    "last_active_date": "2026-12-04"
+    "last_active_date": "2026-12-05"
   },
   "holdings": [
+    {
+      "symbol": "LERNA",
+      "name": "Lernaut",
+      "full_name": "aiyaniqbal/Lernaut",
+      "url": "https://github.com/aiyaniqbal/Lernaut",
+      "description": "",
+      "primary_language": "TypeScript",
+      "technology": "TypeScript / Python",
+      "stars": 1,
+      "forks": 0,
+      "pushed_at": "2026-12-05T06:21:37Z",
+      "pushed_date": "2026-12-05",
+      "days_since_push": 0,
+      "activity_state": "active",
+      "activity_label": "Active (0d)",
+      "topics": []
+    },
     {
       "symbol": "STUDE",
       "name": "student-score-predictor",
@@ -71,23 +88,6 @@
       "days_since_push": 14,
       "activity_state": "active",
       "activity_label": "Active (14d)",
-      "topics": []
-    },
-    {
-      "symbol": "LERNA",
-      "name": "Lernaut",
-      "full_name": "aiyaniqbal/Lernaut",
-      "url": "https://github.com/aiyaniqbal/Lernaut",
-      "description": "",
-      "primary_language": "TypeScript",
-      "technology": "TypeScript / Python",
-      "stars": 1,
-      "forks": 0,
-      "pushed_at": "2026-10-25T05:21:30Z",
-      "pushed_date": "2026-10-25",
-      "days_since_push": 41,
-      "activity_state": "recent",
-      "activity_label": "Recent (41d)",
       "topics": []
     },
     {
@@ -134,38 +134,38 @@
   "languages": [
     {
       "name": "TypeScript",
-      "bytes": 898133,
-      "percentage": 40.27,
+      "bytes": 910734,
+      "percentage": 40.48,
       "color": "#3988D4"
     },
     {
       "name": "Python",
-      "bytes": 575859,
-      "percentage": 25.82,
+      "bytes": 592734,
+      "percentage": 26.34,
       "color": "#32D05B"
     },
     {
       "name": "JavaScript",
-      "bytes": 569372,
-      "percentage": 25.53,
+      "bytes": 581648,
+      "percentage": 25.85,
       "color": "#F0DB4F"
     },
     {
       "name": "CSS",
-      "bytes": 141805,
-      "percentage": 6.36,
+      "bytes": 119608,
+      "percentage": 5.32,
       "color": "#AB87C4"
     },
     {
       "name": "HTML",
       "bytes": 35294,
-      "percentage": 1.58,
+      "percentage": 1.57,
       "color": "#FA514E"
     },
     {
       "name": "Shell & Scripts",
       "bytes": 9953,
-      "percentage": 0.45,
+      "percentage": 0.44,
       "color": "#929BA7"
     }
   ],
@@ -1372,7 +1372,7 @@
     },
     {
       "week_start": "2026-11-29",
-      "total": 4,
+      "total": 5,
       "days": [
         {
           "date": "2026-11-29",
@@ -1412,8 +1412,8 @@
         },
         {
           "date": "2026-12-05",
-          "count": 0,
-          "level": 0,
+          "count": 1,
+          "level": 1,
           "in_range": true
         }
       ]
@@ -1674,14 +1674,23 @@
       "week_start": "2026-11-29",
       "week_end": "2026-12-05",
       "open": 13.81,
-      "high": 16.45,
-      "low": 13.63,
-      "close": 15.05,
-      "volume": 4,
+      "high": 17.45,
+      "low": 13.66,
+      "close": 16.05,
+      "volume": 5,
       "direction": "up"
     }
   ],
   "recent_activity": [
+    {
+      "type": "PUSH",
+      "repo": "Lernaut",
+      "full_name": "aiyaniqbal/Lernaut",
+      "url": "https://github.com/aiyaniqbal/Lernaut",
+      "created_at": "2026-12-05",
+      "timestamp": "2026-12-05T06:21:38Z",
+      "sha": "f3d8dcf"
+    },
     {
       "type": "PUSH",
       "repo": "aiyaniqbal",
@@ -1717,15 +1726,6 @@
       "created_at": "2026-11-24",
       "timestamp": "2026-11-24T10:23:03Z",
       "sha": "b288d11"
-    },
-    {
-      "type": "PUSH",
-      "repo": "chhand",
-      "full_name": "aiyaniqbal/chhand",
-      "url": "https://github.com/aiyaniqbal/chhand",
-      "created_at": "2026-11-21",
-      "timestamp": "2026-11-21T09:03:03Z",
-      "sha": "a1a3356"
     }
   ],
   "recent_event_repo_counts": [
@@ -1743,6 +1743,11 @@
       "repo": "student-score-predictor",
       "full_name": "aiyaniqbal/student-score-predictor",
       "events": 2
+    },
+    {
+      "repo": "Lernaut",
+      "full_name": "aiyaniqbal/Lernaut",
+      "events": 1
     }
   ]
 }
