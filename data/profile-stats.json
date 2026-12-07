@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-06T12:03:28Z",
-  "as_of_date": "2026-12-06",
+  "generated_at": "2026-12-07T13:39:38Z",
+  "as_of_date": "2026-12-07",
   "profile": {
     "username": "aiyaniqbal",
     "name": "Aiyan Iqbal",
@@ -51,9 +51,9 @@
       "forks": 0,
       "pushed_at": "2026-12-05T06:21:37Z",
       "pushed_date": "2026-12-05",
-      "days_since_push": 1,
+      "days_since_push": 2,
       "activity_state": "active",
-      "activity_label": "Active (1d)",
+      "activity_label": "Active (2d)",
       "topics": []
     },
     {
@@ -68,9 +68,9 @@
       "forks": 0,
       "pushed_at": "2026-11-28T15:39:27Z",
       "pushed_date": "2026-11-28",
-      "days_since_push": 8,
+      "days_since_push": 9,
       "activity_state": "active",
-      "activity_label": "Active (8d)",
+      "activity_label": "Active (9d)",
       "topics": []
     },
     {
@@ -85,9 +85,9 @@
       "forks": 0,
       "pushed_at": "2026-11-21T09:03:02Z",
       "pushed_date": "2026-11-21",
-      "days_since_push": 15,
+      "days_since_push": 16,
       "activity_state": "active",
-      "activity_label": "Active (15d)",
+      "activity_label": "Active (16d)",
       "topics": []
     },
     {
@@ -102,9 +102,9 @@
       "forks": 0,
       "pushed_at": "2026-12-06T10:36:58Z",
       "pushed_date": "2026-12-06",
-      "days_since_push": 0,
+      "days_since_push": 1,
       "activity_state": "active",
-      "activity_label": "Active (0d)",
+      "activity_label": "Active (1d)",
       "topics": []
     },
     {
@@ -119,9 +119,9 @@
       "forks": 0,
       "pushed_at": "2026-09-05T10:16:50Z",
       "pushed_date": "2026-09-05",
-      "days_since_push": 92,
+      "days_since_push": 93,
       "activity_state": "quiet",
-      "activity_label": "Quiet (92d)",
+      "activity_label": "Quiet (93d)",
       "topics": []
     }
   ],
@@ -1378,7 +1378,7 @@
           "date": "2026-12-07",
           "count": 0,
           "level": 0,
-          "in_range": false
+          "in_range": true
         },
         {
           "date": "2026-12-08",
@@ -1678,65 +1678,65 @@
   "recent_activity": [
     {
       "type": "PUSH",
-      "repo": "Spam-Guard",
-      "full_name": "aiyaniqbal/Spam-Guard",
-      "url": "https://github.com/aiyaniqbal/Spam-Guard",
-      "created_at": "2026-12-06",
-      "timestamp": "2026-12-06T09:56:15Z",
-      "sha": "6ff12c7"
-    },
-    {
-      "type": "PUSH",
-      "repo": "Spam-Guard",
-      "full_name": "aiyaniqbal/Spam-Guard",
-      "url": "https://github.com/aiyaniqbal/Spam-Guard",
-      "created_at": "2026-12-06",
-      "timestamp": "2026-12-06T06:30:27Z",
-      "sha": "b746014"
-    },
-    {
-      "type": "PUSH",
       "repo": "aiyaniqbal",
       "full_name": "aiyaniqbal/aiyaniqbal",
       "url": "https://github.com/aiyaniqbal/aiyaniqbal",
       "created_at": "2026-12-04",
-      "timestamp": "2026-12-04T15:13:44Z",
-      "sha": "c87a4f9"
+      "timestamp": "2026-12-04T15:09:46Z",
+      "sha": "55d82fc"
     },
     {
       "type": "PUSH",
-      "repo": "Lernaut",
-      "full_name": "aiyaniqbal/Lernaut",
-      "url": "https://github.com/aiyaniqbal/Lernaut",
+      "repo": "Spam-Guard",
+      "full_name": "aiyaniqbal/Spam-Guard",
+      "url": "https://github.com/aiyaniqbal/Spam-Guard",
+      "created_at": "2026-12-06",
+      "timestamp": "2026-12-06T10:36:59Z",
+      "sha": "662a8d6"
+    },
+    {
+      "type": "PUSH",
+      "repo": "Spam-Guard",
+      "full_name": "aiyaniqbal/Spam-Guard",
+      "url": "https://github.com/aiyaniqbal/Spam-Guard",
       "created_at": "2026-12-05",
-      "timestamp": "2026-12-05T06:21:38Z",
-      "sha": "f3d8dcf"
+      "timestamp": "2026-12-05T14:25:35Z",
+      "sha": "08da43f"
     },
     {
       "type": "PUSH",
-      "repo": "aiyaniqbal",
-      "full_name": "aiyaniqbal/aiyaniqbal",
-      "url": "https://github.com/aiyaniqbal/aiyaniqbal",
-      "created_at": "2026-12-04",
-      "timestamp": "2026-12-04T14:59:15Z",
-      "sha": "e708cdc"
+      "repo": "Spam-Guard",
+      "full_name": "aiyaniqbal/Spam-Guard",
+      "url": "https://github.com/aiyaniqbal/Spam-Guard",
+      "created_at": "2026-12-06",
+      "timestamp": "2026-12-06T06:11:48Z",
+      "sha": "d5f66e0"
+    },
+    {
+      "type": "PUSH",
+      "repo": "Spam-Guard",
+      "full_name": "aiyaniqbal/Spam-Guard",
+      "url": "https://github.com/aiyaniqbal/Spam-Guard",
+      "created_at": "2026-12-06",
+      "timestamp": "2026-12-06T05:40:26Z",
+      "sha": "4c82511"
     }
   ],
   "recent_event_repo_counts": [
     {
+      "repo": "Spam-Guard",
+      "full_name": "aiyaniqbal/Spam-Guard",
+      "events": 6
+    },
+    {
       "repo": "aiyaniqbal",
       "full_name": "aiyaniqbal/aiyaniqbal",
-      "events": 3
+      "events": 4
     },
     {
       "repo": "chhand",
       "full_name": "aiyaniqbal/chhand",
       "events": 3
-    },
-    {
-      "repo": "Spam-Guard",
-      "full_name": "aiyaniqbal/Spam-Guard",
-      "events": 2
     },
     {
       "repo": "student-score-predictor",
