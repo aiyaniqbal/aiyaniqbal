@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T14:35:11Z",
-  "as_of_date": "2026-12-08",
+  "generated_at": "2026-12-09T16:54:39Z",
+  "as_of_date": "2026-12-09",
   "profile": {
     "username": "aiyaniqbal",
     "name": "Aiyan Iqbal",
@@ -32,7 +32,7 @@
     "active_period_end": "2026-12-07",
     "active_span_days": 153,
     "total_language_bytes": 2634630,
-    "current_streak_days": 4,
+    "current_streak_days": 0,
     "best_streak_days": 4,
     "best_streak_start": "2026-12-04",
     "best_streak_end": "2026-12-07",
@@ -51,9 +51,9 @@
       "forks": 0,
       "pushed_at": "2026-12-05T06:21:37Z",
       "pushed_date": "2026-12-05",
-      "days_since_push": 3,
+      "days_since_push": 4,
       "activity_state": "active",
-      "activity_label": "Active (3d)",
+      "activity_label": "Active (4d)",
       "topics": []
     },
     {
@@ -68,9 +68,9 @@
       "forks": 0,
       "pushed_at": "2026-11-28T15:39:27Z",
       "pushed_date": "2026-11-28",
-      "days_since_push": 10,
+      "days_since_push": 11,
       "activity_state": "active",
-      "activity_label": "Active (10d)",
+      "activity_label": "Active (11d)",
       "topics": []
     },
     {
@@ -85,9 +85,9 @@
       "forks": 0,
       "pushed_at": "2026-11-21T09:03:02Z",
       "pushed_date": "2026-11-21",
-      "days_since_push": 17,
+      "days_since_push": 18,
       "activity_state": "active",
-      "activity_label": "Active (17d)",
+      "activity_label": "Active (18d)",
       "topics": []
     },
     {
@@ -102,9 +102,9 @@
       "forks": 0,
       "pushed_at": "2026-12-07T16:00:53Z",
       "pushed_date": "2026-12-07",
-      "days_since_push": 1,
+      "days_since_push": 2,
       "activity_state": "active",
-      "activity_label": "Active (1d)",
+      "activity_label": "Active (2d)",
       "topics": []
     },
     {
@@ -119,9 +119,9 @@
       "forks": 0,
       "pushed_at": "2026-09-05T10:16:50Z",
       "pushed_date": "2026-09-05",
-      "days_since_push": 94,
+      "days_since_push": 95,
       "activity_state": "quiet",
-      "activity_label": "Quiet (94d)",
+      "activity_label": "Quiet (95d)",
       "topics": []
     }
   ],
@@ -1390,7 +1390,7 @@
           "date": "2026-12-09",
           "count": 0,
           "level": 0,
-          "in_range": false
+          "in_range": true
         },
         {
           "date": "2026-12-10",
