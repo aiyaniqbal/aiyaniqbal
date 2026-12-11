@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T18:25:30Z",
-  "as_of_date": "2026-12-10",
+  "generated_at": "2026-12-11T19:44:03Z",
+  "as_of_date": "2026-12-11",
   "profile": {
     "username": "aiyaniqbal",
     "name": "Aiyan Iqbal",
@@ -51,9 +51,9 @@
       "forks": 0,
       "pushed_at": "2026-12-05T06:21:37Z",
       "pushed_date": "2026-12-05",
-      "days_since_push": 5,
+      "days_since_push": 6,
       "activity_state": "active",
-      "activity_label": "Active (5d)",
+      "activity_label": "Active (6d)",
       "topics": []
     },
     {
@@ -68,9 +68,9 @@
       "forks": 0,
       "pushed_at": "2026-11-28T15:39:27Z",
       "pushed_date": "2026-11-28",
-      "days_since_push": 12,
+      "days_since_push": 13,
       "activity_state": "active",
-      "activity_label": "Active (12d)",
+      "activity_label": "Active (13d)",
       "topics": []
     },
     {
@@ -85,9 +85,9 @@
       "forks": 0,
       "pushed_at": "2026-11-21T09:03:02Z",
       "pushed_date": "2026-11-21",
-      "days_since_push": 19,
+      "days_since_push": 20,
       "activity_state": "active",
-      "activity_label": "Active (19d)",
+      "activity_label": "Active (20d)",
       "topics": []
     },
     {
@@ -102,9 +102,9 @@
       "forks": 0,
       "pushed_at": "2026-12-07T16:00:53Z",
       "pushed_date": "2026-12-07",
-      "days_since_push": 3,
+      "days_since_push": 4,
       "activity_state": "active",
-      "activity_label": "Active (3d)",
+      "activity_label": "Active (4d)",
       "topics": []
     },
     {
@@ -119,9 +119,9 @@
       "forks": 0,
       "pushed_at": "2026-09-05T10:16:50Z",
       "pushed_date": "2026-09-05",
-      "days_since_push": 96,
+      "days_since_push": 97,
       "activity_state": "quiet",
-      "activity_label": "Quiet (96d)",
+      "activity_label": "Quiet (97d)",
       "topics": []
     }
   ],
@@ -1402,7 +1402,7 @@
           "date": "2026-12-11",
           "count": 0,
           "level": 0,
-          "in_range": false
+          "in_range": true
         },
         {
           "date": "2026-12-12",
