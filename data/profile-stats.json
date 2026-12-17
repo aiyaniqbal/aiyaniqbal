@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T14:30:31Z",
-  "as_of_date": "2026-12-16",
+  "generated_at": "2026-12-17T09:58:23Z",
+  "as_of_date": "2026-12-17",
   "profile": {
     "username": "aiyaniqbal",
     "name": "Aiyan Iqbal",
@@ -24,9 +24,9 @@
     "contributions_26w": 56,
     "active_days_26w": 15,
     "contributions_last_30d": 27,
-    "contributions_prev_30d": 9,
-    "delta_30d": 18,
-    "delta_30d_pct": 200.0,
+    "contributions_prev_30d": 6,
+    "delta_30d": 21,
+    "delta_30d_pct": 350.0,
     "momentum_index": 22.91,
     "active_period_start": "2026-07-08",
     "active_period_end": "2026-12-07",
@@ -51,9 +51,9 @@
       "forks": 0,
       "pushed_at": "2026-12-05T06:21:37Z",
       "pushed_date": "2026-12-05",
-      "days_since_push": 11,
+      "days_since_push": 12,
       "activity_state": "active",
-      "activity_label": "Active (11d)",
+      "activity_label": "Active (12d)",
       "topics": []
     },
     {
@@ -68,9 +68,9 @@
       "forks": 0,
       "pushed_at": "2026-11-28T15:39:27Z",
       "pushed_date": "2026-11-28",
-      "days_since_push": 18,
+      "days_since_push": 19,
       "activity_state": "active",
-      "activity_label": "Active (18d)",
+      "activity_label": "Active (19d)",
       "topics": []
     },
     {
@@ -85,9 +85,9 @@
       "forks": 0,
       "pushed_at": "2026-11-21T09:03:02Z",
       "pushed_date": "2026-11-21",
-      "days_since_push": 25,
+      "days_since_push": 26,
       "activity_state": "recent",
-      "activity_label": "Recent (25d)",
+      "activity_label": "Recent (26d)",
       "topics": []
     },
     {
@@ -102,9 +102,9 @@
       "forks": 0,
       "pushed_at": "2026-12-07T16:00:53Z",
       "pushed_date": "2026-12-07",
-      "days_since_push": 9,
+      "days_since_push": 10,
       "activity_state": "active",
-      "activity_label": "Active (9d)",
+      "activity_label": "Active (10d)",
       "topics": []
     },
     {
@@ -119,9 +119,9 @@
       "forks": 0,
       "pushed_at": "2026-09-05T10:16:50Z",
       "pushed_date": "2026-09-05",
-      "days_since_push": 102,
+      "days_since_push": 103,
       "activity_state": "quiet",
-      "activity_label": "Quiet (102d)",
+      "activity_label": "Quiet (103d)",
       "topics": []
     }
   ],
@@ -1396,7 +1396,7 @@
           "date": "2026-12-17",
           "count": 0,
           "level": 0,
-          "in_range": false
+          "in_range": true
         },
         {
           "date": "2026-12-18",
@@ -1734,11 +1734,6 @@
       "events": 4
     },
     {
-      "repo": "chhand",
-      "full_name": "aiyaniqbal/chhand",
-      "events": 3
-    },
-    {
       "repo": "student-score-predictor",
       "full_name": "aiyaniqbal/student-score-predictor",
       "events": 2
@@ -1746,6 +1741,11 @@
     {
       "repo": "Lernaut",
       "full_name": "aiyaniqbal/Lernaut",
+      "events": 1
+    },
+    {
+      "repo": "chhand",
+      "full_name": "aiyaniqbal/chhand",
       "events": 1
     }
   ]
