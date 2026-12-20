@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T09:20:46Z",
-  "as_of_date": "2026-12-19",
+  "generated_at": "2026-12-20T09:29:10Z",
+  "as_of_date": "2026-12-20",
   "profile": {
     "username": "aiyaniqbal",
     "name": "Aiyan Iqbal",
@@ -27,7 +27,7 @@
     "contributions_prev_30d": 6,
     "delta_30d": 21,
     "delta_30d_pct": 350.0,
-    "momentum_index": 22.91,
+    "momentum_index": 18.33,
     "active_period_start": "2026-07-08",
     "active_period_end": "2026-12-07",
     "active_span_days": 153,
@@ -51,9 +51,9 @@
       "forks": 0,
       "pushed_at": "2026-12-05T06:21:37Z",
       "pushed_date": "2026-12-05",
-      "days_since_push": 14,
+      "days_since_push": 15,
       "activity_state": "active",
-      "activity_label": "Active (14d)",
+      "activity_label": "Active (15d)",
       "topics": []
     },
     {
@@ -68,9 +68,9 @@
       "forks": 0,
       "pushed_at": "2026-11-28T15:39:27Z",
       "pushed_date": "2026-11-28",
-      "days_since_push": 21,
-      "activity_state": "active",
-      "activity_label": "Active (21d)",
+      "days_since_push": 22,
+      "activity_state": "recent",
+      "activity_label": "Recent (22d)",
       "topics": []
     },
     {
@@ -85,9 +85,9 @@
       "forks": 0,
       "pushed_at": "2026-11-21T09:03:02Z",
       "pushed_date": "2026-11-21",
-      "days_since_push": 28,
+      "days_since_push": 29,
       "activity_state": "recent",
-      "activity_label": "Recent (28d)",
+      "activity_label": "Recent (29d)",
       "topics": []
     },
     {
@@ -102,9 +102,9 @@
       "forks": 0,
       "pushed_at": "2026-12-07T16:00:53Z",
       "pushed_date": "2026-12-07",
-      "days_since_push": 12,
+      "days_since_push": 13,
       "activity_state": "active",
-      "activity_label": "Active (12d)",
+      "activity_label": "Active (13d)",
       "topics": []
     },
     {
@@ -119,9 +119,9 @@
       "forks": 0,
       "pushed_at": "2026-09-05T10:16:50Z",
       "pushed_date": "2026-09-05",
-      "days_since_push": 105,
+      "days_since_push": 106,
       "activity_state": "quiet",
-      "activity_label": "Quiet (105d)",
+      "activity_label": "Quiet (106d)",
       "topics": []
     }
   ],
@@ -164,54 +164,6 @@
     }
   ],
   "calendar_26w": [
-    {
-      "week_start": "2026-06-21",
-      "total": 0,
-      "days": [
-        {
-          "date": "2026-06-21",
-          "count": 0,
-          "level": 0,
-          "in_range": true
-        },
-        {
-          "date": "2026-06-22",
-          "count": 0,
-          "level": 0,
-          "in_range": true
-        },
-        {
-          "date": "2026-06-23",
-          "count": 0,
-          "level": 0,
-          "in_range": true
-        },
-        {
-          "date": "2026-06-24",
-          "count": 0,
-          "level": 0,
-          "in_range": true
-        },
-        {
-          "date": "2026-06-25",
-          "count": 0,
-          "level": 0,
-          "in_range": true
-        },
-        {
-          "date": "2026-06-26",
-          "count": 0,
-          "level": 0,
-          "in_range": true
-        },
-        {
-          "date": "2026-06-27",
-          "count": 0,
-          "level": 0,
-          "in_range": true
-        }
-      ]
-    },
     {
       "week_start": "2026-06-28",
       "total": 0,
@@ -1411,19 +1363,57 @@
           "in_range": true
         }
       ]
+    },
+    {
+      "week_start": "2026-12-20",
+      "total": 0,
+      "days": [
+        {
+          "date": "2026-12-20",
+          "count": 0,
+          "level": 0,
+          "in_range": true
+        },
+        {
+          "date": "2026-12-21",
+          "count": 0,
+          "level": 0,
+          "in_range": false
+        },
+        {
+          "date": "2026-12-22",
+          "count": 0,
+          "level": 0,
+          "in_range": false
+        },
+        {
+          "date": "2026-12-23",
+          "count": 0,
+          "level": 0,
+          "in_range": false
+        },
+        {
+          "date": "2026-12-24",
+          "count": 0,
+          "level": 0,
+          "in_range": false
+        },
+        {
+          "date": "2026-12-25",
+          "count": 0,
+          "level": 0,
+          "in_range": false
+        },
+        {
+          "date": "2026-12-26",
+          "count": 0,
+          "level": 0,
+          "in_range": false
+        }
+      ]
     }
   ],
   "candles_26w": [
-    {
-      "week_start": "2026-06-21",
-      "week_end": "2026-06-27",
-      "open": 0.0,
-      "high": 0.0,
-      "low": 0.0,
-      "close": 0.0,
-      "volume": 0,
-      "direction": "flat"
-    },
     {
       "week_start": "2026-06-28",
       "week_end": "2026-07-04",
@@ -1671,6 +1661,16 @@
       "high": 28.64,
       "low": 22.62,
       "close": 22.91,
+      "volume": 0,
+      "direction": "down"
+    },
+    {
+      "week_start": "2026-12-20",
+      "week_end": "2026-12-26",
+      "open": 22.91,
+      "high": 22.91,
+      "low": 18.03,
+      "close": 18.33,
       "volume": 0,
       "direction": "down"
     }
