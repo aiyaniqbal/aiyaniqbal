@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27T10:25:30Z",
-  "as_of_date": "2026-12-27",
+  "generated_at": "2026-12-28T11:42:26Z",
+  "as_of_date": "2026-12-28",
   "profile": {
     "username": "aiyaniqbal",
     "name": "Aiyan Iqbal",
@@ -23,10 +23,10 @@
     "contributions_this_year": 56,
     "contributions_26w": 56,
     "active_days_26w": 15,
-    "contributions_last_30d": 23,
-    "contributions_prev_30d": 9,
-    "delta_30d": 14,
-    "delta_30d_pct": 155.6,
+    "contributions_last_30d": 21,
+    "contributions_prev_30d": 11,
+    "delta_30d": 10,
+    "delta_30d_pct": 90.9,
     "momentum_index": 14.66,
     "active_period_start": "2026-07-08",
     "active_period_end": "2026-12-07",
@@ -51,9 +51,9 @@
       "forks": 0,
       "pushed_at": "2026-12-05T06:21:37Z",
       "pushed_date": "2026-12-05",
-      "days_since_push": 22,
+      "days_since_push": 23,
       "activity_state": "recent",
-      "activity_label": "Recent (22d)",
+      "activity_label": "Recent (23d)",
       "topics": []
     },
     {
@@ -68,9 +68,9 @@
       "forks": 0,
       "pushed_at": "2026-11-28T15:39:27Z",
       "pushed_date": "2026-11-28",
-      "days_since_push": 29,
+      "days_since_push": 30,
       "activity_state": "recent",
-      "activity_label": "Recent (29d)",
+      "activity_label": "Recent (30d)",
       "topics": []
     },
     {
@@ -85,9 +85,9 @@
       "forks": 0,
       "pushed_at": "2026-11-21T09:03:02Z",
       "pushed_date": "2026-11-21",
-      "days_since_push": 36,
+      "days_since_push": 37,
       "activity_state": "recent",
-      "activity_label": "Recent (36d)",
+      "activity_label": "Recent (37d)",
       "topics": []
     },
     {
@@ -102,9 +102,9 @@
       "forks": 0,
       "pushed_at": "2026-12-07T16:00:53Z",
       "pushed_date": "2026-12-07",
-      "days_since_push": 20,
+      "days_since_push": 21,
       "activity_state": "active",
-      "activity_label": "Active (20d)",
+      "activity_label": "Active (21d)",
       "topics": []
     },
     {
@@ -119,9 +119,9 @@
       "forks": 0,
       "pushed_at": "2026-09-05T10:16:50Z",
       "pushed_date": "2026-09-05",
-      "days_since_push": 113,
+      "days_since_push": 114,
       "activity_state": "quiet",
-      "activity_label": "Quiet (113d)",
+      "activity_label": "Quiet (114d)",
       "topics": []
     }
   ],
@@ -1378,7 +1378,7 @@
           "date": "2026-12-28",
           "count": 0,
           "level": 0,
-          "in_range": false
+          "in_range": true
         },
         {
           "date": "2026-12-29",
